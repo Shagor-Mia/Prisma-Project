@@ -1,0 +1,30 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+dist/
+out/
+build/
+
+logs/
+*.log
+npm-debug.log*
+
+# Prisma local database (if ever used)
+prisma/dev.db
+prisma/
+prisma
+prisma/test.db
+prisma/*.db-journal
+
+# Editor/OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Test coverage (if you use Jest or similar later)
+coverage/
